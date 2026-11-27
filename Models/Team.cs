@@ -4,7 +4,6 @@ namespace SportsTournamentSystem.Models
 {
     public class Team
     {
-        // Encapsulated properties matching the UML Class Diagram
         public int TeamId { get; set; }
         public string Name { get; set; }
         public string CoachName { get; set; }
@@ -15,7 +14,6 @@ namespace SportsTournamentSystem.Models
         public int GoalsFor { get; set; }
         public int GoalsAgainst { get; set; }
 
-        // Parameterless constructor required for JSON serialization
         public Team() { }
 
         public Team(int teamId, string name, string coachName)
@@ -26,7 +24,6 @@ namespace SportsTournamentSystem.Models
             ResetStats();
         }
 
-        // Computed properties for Goal Difference and League Points
         public int GetGoalDifference()
         {
             return GoalsFor - GoalsAgainst;
@@ -34,7 +31,6 @@ namespace SportsTournamentSystem.Models
 
         public int GetPoints()
         {
-            // Win = 3 pts, Draw = 1 pt, Loss = 0 pts (FR-07)
             return (Wins * 3) + (Draws * 1);
         }
 

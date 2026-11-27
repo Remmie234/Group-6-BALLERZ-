@@ -13,7 +13,6 @@ namespace SportsTournamentSystem.Models
         public int AwayScore { get; set; }
         public bool IsCompleted { get; set; }
 
-        // Parameterless constructor required for JSON serialization
         public Match() { }
 
         public Match(int matchId, Team homeTeam, Team awayTeam)

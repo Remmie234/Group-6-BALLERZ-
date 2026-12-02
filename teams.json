@@ -1,0 +1,46 @@
+[
+  {
+    "TeamId": 1,
+    "Name": "Arsenal",
+    "CoachName": "Mikel Arteta",
+    "Played": 3,
+    "Wins": 3,
+    "Draws": 0,
+    "Losses": 0,
+    "GoalsFor": 13,
+    "GoalsAgainst": 6
+  },
+  {
+    "TeamId": 2,
+    "Name": "Man City",
+    "CoachName": "Enzo Maresca",
+    "Played": 3,
+    "Wins": 1,
+    "Draws": 1,
+    "Losses": 1,
+    "GoalsFor": 7,
+    "GoalsAgainst": 7
+  },
+  {
+    "TeamId": 3,
+    "Name": "Liverpool",
+    "CoachName": "Andoni Iraola",
+    "Played": 3,
+    "Wins": 1,
+    "Draws": 0,
+    "Losses": 2,
+    "GoalsFor": 8,
+    "GoalsAgainst": 9
+  },
+  {
+    "TeamId": 4,
+    "Name": "Chelsea",
+    "CoachName": "Xabi Alonso",
+    "Played": 3,
+    "Wins": 0,
+    "Draws": 1,
+    "Losses": 2,
+    "GoalsFor": 7,
+    "GoalsAgainst": 13
+  }
+]

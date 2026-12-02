@@ -1,0 +1,15 @@
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\bin\Debug\net8.0\SportsTournamentSystem.exe
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\bin\Debug\net8.0\SportsTournamentSystem.deps.json
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\bin\Debug\net8.0\SportsTournamentSystem.runtimeconfig.json
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\bin\Debug\net8.0\SportsTournamentSystem.dll
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\bin\Debug\net8.0\SportsTournamentSystem.pdb
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.AssemblyInfoInputs.cache
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.AssemblyInfo.cs
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.csproj.CoreCompileInputs.cache
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.sourcelink.json
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.dll
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\refint\SportsTournamentSystem.dll
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.pdb
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\SportsTournamentSystem.genruntimeconfig.cache
+C:\Users\tolud\Desktop\Group-6-BALLERZ-\obj\Debug\net8.0\ref\SportsTournamentSystem.dll
